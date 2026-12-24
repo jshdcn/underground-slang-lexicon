@@ -30,9 +30,9 @@
 
 клад、按头、保X承诺、bảo hiểm、茶水、吃肉、出、d、发车、飞单、garansi、鸽单、公群、供需、鬼担保、黑款、japri、假公群、假押、joy miner、抗投不抗炸、抗投诉、料商、埋雷、免测、内层、no access、not VM made、跑路、penipuan、plug、三黑、上车、上押、双押、私家、台红、trung gian、无鸭可侧、下户、协议球、一手、招车、总代、走担保、走y
 
-## 上游·终端与设备破解（30）
+## 上游·终端与设备破解（31）
 
-alat tempur ojol、aman notif、Facial Queimada、fantasma、分发、FRP、改机、解BL、禁飞区解锁、Magisk、免杀、秒拨、mod、魔改、母鸡、拿站、企业签、Root、肉鸡、setbid、手机口、刷机、偷渡包、挖洞、外挂、虚拟定位、云机号、砸壳、转账模拟器、注册机
+alat tempur ojol、aman notif、Facial Queimada、fantasma、分发、FRP、改机、解BL、禁飞区解锁、Magisk、马甲包、免杀、秒拨、mod、魔改、母鸡、拿站、企业签、Root、肉鸡、setbid、手机口、刷机、偷渡包、挖洞、外挂、虚拟定位、云机号、砸壳、转账模拟器、注册机
 
 ## 上游·混淆与规避手法（22）
 
